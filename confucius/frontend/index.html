@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confucius AI</title>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Rem:wght@700&display=swap');
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        background: radial-gradient(ellipse at 66% 33%, #243832 0%, #242424 70%);
+        height: 100vh;
+        font-family: system-ui, sans-serif;
+      }
+      #initial-loader {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 24px;
+        height: 100vh;
+      }
+      #initial-loader .title {
+        font-family: 'Rem', system-ui, sans-serif;
+        font-size: 22px;
+        font-weight: 700;
+        letter-spacing: 0.18em;
+        color: #ffffff;
+        text-transform: uppercase;
+      }
+      #initial-loader .title .ai { color: #4a9a78; }
+      #initial-loader .spinner {
+        width: 28px;
+        height: 28px;
+        border: 2px solid rgba(255,255,255,0.15);
+        border-top-color: #4a9a78;
+        border-radius: 50%;
+        animation: spin 0.9s linear infinite;
+      }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      #initial-loader .label {
+        font-size: 13px;
+        color: rgba(255,255,255,0.4);
+        letter-spacing: 0.05em;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="initial-loader">
+      <span class="title">CONFUCIUS <span class="ai">AI</span></span>
+      <div class="spinner"></div>
+      <span class="label">Starting up…</span>
+    </div>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+configuration:
+  ai_model:
+    name: AI Model
+    description: >-
+      Select the AI provider and model to use. Format: provider:model.
+      Supported providers: chatgpt, claude, gemini.
+  api_key:
+    name: API Key
+    description: >-
+      Your API key for the selected AI provider.
+      Leave empty if using a custom base URL with no authentication.
+  advanced:
+    name: Advanced Settings
+    openai_base_url:
+      name: OpenAI Base URL
+      description: >-
+        Base URL for the OpenAI-compatible API. Change only if using a custom
+        or self-hosted endpoint.
+    claude_base_url:
+      name: Claude Base URL
+      description: >-
+        Base URL for the Anthropic Claude API. Change only if using a custom
+        or self-hosted endpoint.
+    gemini_base_url:
+      name: Gemini Base URL
+      description: >-
+        Base URL for the Google Gemini API. Change only if using a custom
+        or self-hosted endpoint.

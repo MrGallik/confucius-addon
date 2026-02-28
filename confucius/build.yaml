@@ -1,0 +1,9 @@
+build_from:
+  amd64: "ghcr.io/home-assistant/amd64-base-alpine:3.19"
+  aarch64: "ghcr.io/home-assistant/aarch64-base-alpine:3.19"
+  armv7: "ghcr.io/home-assistant/armv7-base-alpine:3.19"
+  armhf: "ghcr.io/home-assistant/armhf-base-alpine:3.19"
+labels:
+  org.opencontainers.image.title: "Confucius"
+  org.opencontainers.image.description: "AI assistant for Home Assistant"
+  org.opencontainers.image.licenses: "MIT"
